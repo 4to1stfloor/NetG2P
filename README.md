@@ -3,6 +3,9 @@
 
 **NetG2P**: **N**etwork-based **G**enotype-to(**2**)-**P**henotype transformation identifies key signaling crosstalks for prognosis in pan-cancer study
 
+> **Published**: Lee et al. *BMC Biology* (2026) 24:85
+> DOI: [10.1186/s12915-026-02559-x](https://doi.org/10.1186/s12915-026-02559-x)
+
 ## Table of Contents
 
 - [Graphical abstract](#graphical-abstract)
